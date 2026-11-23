@@ -3,9 +3,9 @@
 cask "gitfolio-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.10"
-  sha256 arm:   "4f9784b0e06bd78f58918acb30bc8f2fc3ba2632afa78d6dc5f8f8aaa1c498b7",
-         intel: "eba34efa37fed185cb57081c13bd1007a4295bd1a3f9714f73c181476f0e3156"
+  version "0.1.11"
+  sha256 arm:   "4f530807f7c0c6ad60c865b6c66ad9b27425ab625188f6cddbfe93c0a6f75ba6",
+         intel: "cb30df4d95098685ee4b2ea35ed726f3b0fbee19a6a6d2bb64084e90e0beb912"
 
   url "https://github.com/Alineteam-Inc/GitFolio-APP/releases/download/v#{version}/GitFolio_macos_#{arch}.dmg"
   name "GitFolio"
