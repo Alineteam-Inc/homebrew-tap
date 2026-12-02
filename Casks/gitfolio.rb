@@ -9,25 +9,25 @@ cask "gitfolio" do
     end
   end
 
-  version "0.9.1"
+  version "1.0.0"
 
   on_macos do
     on_arm do
-      sha256 "9a97f86546e8a46a925e66a9be5a155ef409b5253b60595e6274be6476470e15"
+      sha256 "fad09d78a6024658173bda42547dbd4693c706ee373db98a593542593d698e07"
       url "https://github.com/Alineteam-Inc/GitFolio-CLI/releases/download/v#{version}/gitfolio_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aa3d3fe97a20d6d311fbd2c83d00b5f114465ebb3137da7a7e18dcf1c9aece7c"
+      sha256 "2f026a34ec1c2e5791490715ddedd2fb08d8e14620bf79dc6dcab67cb4a13647"
       url "https://github.com/Alineteam-Inc/GitFolio-CLI/releases/download/v#{version}/gitfolio_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ad515df0b125b55a62044bbb04baa82fee15147559d771a31498ecaf1f061d9d"
+      sha256 "345d3446c0d9aaeaa1d21eda2295b5c8ce3887ae6c4ac40b8735af6b210637ea"
       url "https://github.com/Alineteam-Inc/GitFolio-CLI/releases/download/v#{version}/gitfolio_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "85129ffe654ad4090e3b21294db8c0856211a38b69d2d80a2169308b59024726"
+      sha256 "b2532e3414ac19915ee657d39f1f3f4d15b510dfc0a43be406f1141240abfafe"
       url "https://github.com/Alineteam-Inc/GitFolio-CLI/releases/download/v#{version}/gitfolio_linux_amd64.tar.gz"
     end
   end
